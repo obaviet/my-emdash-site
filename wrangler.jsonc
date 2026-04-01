@@ -1,39 +1,35 @@
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "my-emdash-site",
-	"main": "./src/worker.ts",
-	"compatibility_date": "2026-03-29",
-	"compatibility_flags": [
-		"nodejs_compat"
-	],
-	"assets": {
-		"directory": "./dist",
-	},
-	"d1_databases": [
-		{
-			"binding": "DB",
-			"database_name": "my-emdash-site","database_id": "6ac118db-6d95-4de7-8e33-0de224d634cb",
-			// Run `wrangler d1 create my-emdash-site` and paste the ID here
-		},
-	],
-	"r2_buckets": [
-		{
-			"binding": "MEDIA",
-			"bucket_name": "my-emdash-media","preview_bucket_name": "my-emdash-media",
-		},
-	],
-	"observability": {
-		"enabled": true,
-	},
-   "kv_namespaces": [
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-emdash-site",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-03-29",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "./dist",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "my-emdash-site",
+      "database_id": "6ac118db-6d95-4de7-8e33-0de224d634cb"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "my-emdash-media",
+      "preview_bucket_name": "my-emdash-media"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
     {
       "binding": "SESSION",
       "id": "fa582060a39548f3a85a129c3006a474"
-    },
-  ],
-	"worker_loaders": [
-		{
-			"binding": "LOADER",
-		},
-	],
+    }
+  ]
 }
