@@ -29,8 +29,8 @@
     {
       "binding": "SESSION",
       "id": "fa582060a39548f3a85a129c3006a474"
-    }
-  ]
+    },
+  ],
 	"worker_loaders": [
 		{
 			"binding": "LOADER",
